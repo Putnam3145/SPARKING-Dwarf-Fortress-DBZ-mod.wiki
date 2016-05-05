@@ -4,13 +4,5 @@ In Sparking, Genki is determined by endurance, Yūki by willpower and Shōki by 
 
 How much of an individual's ki potential goes into an attack is determined by a mix of factors, depending on which kind of ki:
 * Genki is affected by health, though fighting skill mitigates the issues (and will reduce the amount of genki available when below proficient)
-* Yūki is affected by various emotions; most postive emotions will hearten an individual and most negative emotions will dishearten them. Discipline skill mitigates this. Some negative emotions will hearten an individual:  
-    * Rage
-    * Wrath
-    * Anger
-    * Ferocity
-    * Bitterness
-    * Hatred
-    * Loathing
-    * Outrage
-* Shōki is affected by stress; the more stressed a unit, the worse their shōki control is. Discipline mitigates this.
+* Yūki is affected by stress; the more stressed a unit, the worse their yūki control is. Discipline mitigates this.
+* Shōki is affected by distractedness; the more distracted a unit, the worse their shōki control is. Discipline mitigates this.
