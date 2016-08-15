@@ -6,3 +6,5 @@ How much of an individual's ki potential goes into an attack is determined by a 
 * Genki is affected by health, though fighting skill mitigates the issues (and will reduce the amount of genki available when below proficient)
 * Yūki is affected by stress; the more stressed a unit, the worse their yūki control is. Discipline mitigates this.
 * Shōki is affected by distractedness; the more distracted a unit, the worse their shōki control is. Discipline mitigates this.
+
+Every attack will always use ki; the player does not need to do anything special to boost their power with their ki.
