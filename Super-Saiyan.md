@@ -28,3 +28,5 @@ There are three non-Super Saiyan saiyan transformations, as well:
 1. Oozaru, a 10x boost.
 2. Ultra Instinct "Sign", which provides a massive ki multiplier and makes all attacks on the user miss.
 3. Ultra Instinct, which provides a massive ki multiplier and makes every attack by the user hit and every attack on the user miss. This is the strongest transformation.
+
+The Ultra Instinct transformations can only happen under extreme duress, and will only appear when a saiyan very well-trained in god ki is fighting.
