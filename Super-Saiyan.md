@@ -5,7 +5,7 @@ An individual Saiyan will be capable of going Super Saiyan with a power level of
 The levels and their power boosts are as follows:
 
 1. Super Saiyan, 50x boost (can increase with training), can transform at 3,000,000.
-2. Super Saiyan 2, double the Super Saiyan Boost (up to quadruple with training), can transform at 56,250,000.
+2. Super Saiyan 2, double the Super Saiyan Boost (up to quadruple with training), can transform at 56,250,000 AND when Super Saiyan is trained well enough.
 3. Super Saiyan 3, eight times the Super Saiyan boost, can transform at 625,000,000
 4. Super Saiyan Blue, same as Super Saiyan boost, can transform at 625,000,000, and only with the help of a god.
 5. Beyond Super Saiyan Blue, same as Super Saiyan 2 boost, only attainable with a very well-trained Super Saiyan God.
